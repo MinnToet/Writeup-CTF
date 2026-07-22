@@ -79,3 +79,4 @@ plain = bytes(flag[i] ^ scrambled[i] for i in range(L))
 print()
 print("Recovered key :", key.hex())
 print("Plaintext :", plain)
+#Flag: grodno{meowMeoWmEOwmeeoowMEOWWW} 
