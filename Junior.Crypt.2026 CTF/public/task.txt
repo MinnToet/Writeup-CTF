@@ -1,0 +1,7 @@
+Recovered files from a crashed signing service:
+- capture.log
+- vault.json
+- pubkey.txt
+- crash_strings.txt
+
+Extract the flag in grodno{...} format.

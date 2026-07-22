@@ -1,0 +1,13 @@
+{
+  "title": "Aperture Science AES: Weighted Companion Cube",
+  "mode": "aperture-companion-stream-v2",
+  "block_size": 16,
+  "format": [
+    "[Aperture Archive]",
+    "item=18",
+    "status=12",
+    "sector=12",
+    "memo=64"
+  ],
+  "note": "Every archive in this batch was encrypted under the same boot-state."
+}

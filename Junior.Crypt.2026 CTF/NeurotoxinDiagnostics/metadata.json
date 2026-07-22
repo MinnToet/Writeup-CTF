@@ -1,0 +1,6 @@
+{
+  "title": "Aperture Science AES: Neurotoxin Diagnostics",
+  "mode": "aes-cbc",
+  "block_size": 16,
+  "note": "Only packet timing telemetry survived the diagnostic run."
+}

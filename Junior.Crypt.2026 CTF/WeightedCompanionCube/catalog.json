@@ -1,0 +1,34 @@
+{
+  "item": [
+    "cake voucher",
+    "companion cube",
+    "morality core",
+    "neurotoxin rig",
+    "portal device",
+    "turret shell"
+  ],
+  "status": [
+    "calibrating",
+    "issued",
+    "missing",
+    "quarantined",
+    "retired",
+    "staged"
+  ],
+  "sector": [
+    "alpha-17",
+    "beta-05",
+    "delta-33",
+    "epsilon-09",
+    "gamma-12",
+    "omega-01"
+  ],
+  "memo": [
+    "incineration queue delayed until morale stabilizes",
+    "maintenance insists this core is not technically screaming",
+    "portal residue exceeded acceptable cake-adjacent limits",
+    "reward paperwork misplaced by enrichment accounting",
+    "subject filed another complaint about sentient cubes",
+    "telemetry reset repeated after unauthorized empathy event"
+  ]
+}

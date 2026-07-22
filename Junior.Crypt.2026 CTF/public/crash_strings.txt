@@ -1,0 +1,10 @@
+ECDSA_sign_digest
+secp256k1
+bucket_a
+bucket_b
+bucket_c
+trace|
+sha256
+nonce telemetry
+AES_GCM
+privkey digest -> vault key
