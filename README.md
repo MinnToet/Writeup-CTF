@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CTF Writeups
 
 A collection of my Capture The Flag (CTF) writeups and challenge solutions.
