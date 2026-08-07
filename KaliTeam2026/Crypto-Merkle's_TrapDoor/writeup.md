@@ -20,7 +20,7 @@ Mục tiêu: giải mã ciphertext lấy được flag có dạng `KaliTeam{...}
 Ở bài này, public key được cho nhưng có thể bị hoán vị hoặc không ở dạng dễ giải ngược. Cách đơn giản nhưng hiệu quả là thử hoán vị các phần tử public key (8! = 40320 khả năng) rồi với mỗi hoán vị xây bảng ánh xạ từ tổng (sum) của mọi subset 8-bit (0..255) sang vector bit tương ứng. Nếu với hoán vị đó tất cả các giá trị ciphertext đều tồn tại trong bảng (không trùng lặp/không thiếu), ta có thể dịch từng giá trị về 8 bit và ghép thành bytes để nhận plaintext.
 
 ## Ý tưởng giải
-1. Chia chuỗi hex ciphertext thành từng block 4 hex ký tự (tức 16-bit) và chuyển sang số nguyên (base 16) — đó là danh sách các tổng (sums).
+1. Chia chuỗi hex ciphertext thành từng block 4 hex ký tự (tức 16-bit) và chuyển sang số nguyên (base 16) - đó là danh sách các tổng (sums).
 2. Duyệt mọi hoán vị của public key (8 phần tử).
 3. Với mỗi hoán vị, tạo bảng `table` mapping `sum -> bits` bằng cách lặp mask từ 0 đến 255:
    - Chuyển mask thành vector 8 bit (bit lớn nhất tương ứng index 0 trong mã gốc),
@@ -53,4 +53,4 @@ KaliTeam{M4rK14_h3lLm3n_Kn3ps3cK}
 - Cơ chế ở đây không cần biết các tham số private (như modul hoặc multiplier) của Merkle–Hellman vì thay vào đó ta thử hoán vị public key và dùng lookup table của mọi subset: kỹ thuật này tận dụng kích thước nhỏ (8 bit) của block.
 - Nếu số lượng phần tử key lớn hơn (ví dụ 20+), phương pháp brute-force hoán vị sẽ không khả thi; cần dùng thuật toán giải subset-sum với trapdoor hoặc khai thác cấu trúc siêu tăng (superincreasing) để giải nhanh.
 
-Nếu muốn, có thể thêm đoạn mã rút gọn để chạy nhanh, hoặc mở rộng writeup với phân tích về Merkle–Hellman (cách sinh public/private key, các tấn công điển hình, vì sao Merkle–Hellman dễ bị dò phá) — cho biết nếu muốn bổ sung.
+Nếu muốn, có thể thêm đoạn mã rút gọn để chạy nhanh, hoặc mở rộng writeup với phân tích về Merkle–Hellman (cách sinh public/private key, các tấn công điển hình, vì sao Merkle–Hellman dễ bị dò phá) - cho biết nếu muốn bổ sung.
